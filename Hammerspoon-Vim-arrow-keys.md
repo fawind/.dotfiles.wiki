@@ -1,5 +1,3 @@
-# Hammerspoon Vim arrow keys
-
 ```lua
 local function pressFn(mods, key)
 	if key == nil then
