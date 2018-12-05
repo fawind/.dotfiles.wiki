@@ -1,3 +1,23 @@
+# Docker
+
+[source](https://hackernoon.com/pixelbook-revisited-running-docker-containers-aa7c742a7dec)
+
+```
+crosh> vmc start termina
+(termina) chronos@localhost ~ $ lxc profile unset default security.syscalls.blacklist
+(termina) chronos@localhost ~ $ lxc profile apply penguin default
+Profiles default applied to penguin
+(termina) chronos@localhost ~ $ lxc restart penguin
+```
+
+# OpenVPN
+
+```
+crosh> shell; sudo su
+stop shill && start shill BLACKLISTED_DEVICES=tun0
+openvpn ...
+```
+
 # Change container title bar color
 
 [source](https://www.reddit.com/r/Crostini/comments/9ijzzs/is_it_possible_to_change_the_style_of_the/)
