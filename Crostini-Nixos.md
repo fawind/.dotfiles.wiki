@@ -4,3 +4,5 @@
 `lxc init local:nixos nixos -p nixos`
 
 `lxc profile device add nixos-fresh root disk path=/ pool=default`
+
+`echo -e "lxc.init_cmd = /init\nlxc.aa_allow_incomplete = 1" | lxc config profile set nixos-fresh raw.lxc -`
