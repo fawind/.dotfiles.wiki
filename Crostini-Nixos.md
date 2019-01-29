@@ -17,4 +17,4 @@
 
 `lxc profile device add nixos-fresh root disk path=/ pool=default`
 
-`echo -e "lxc.init_cmd = /init\nlxc.aa_allow_incomplete = 1" | lxc config profile set nixos-fresh raw.lxc -` [other version](https://github.com/NixOS/nixpkgs/issues/9735#issuecomment-451321019)
+`echo -e "lxc.init.cmd = /init\nlxc.apparmor.allow_incomplete = 1" | lxc config profile set nixos-fresh raw.lxc -` [other version](https://github.com/NixOS/nixpkgs/issues/9735#issuecomment-451321019)
