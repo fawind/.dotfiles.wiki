@@ -7,3 +7,8 @@
 * [Spectacle](https://www.spectacleapp.com/)
 * [Beardedspice](https://github.com/beardedspice/beardedspice)
 * [Cursorcerer](http://doomlaser.com/cursorcerer-hide-your-cursor-at-will/)
+
+## Todo
+
+* Nix for package management (instead of brew)
+* Only show calendar, time, battery in tbar
