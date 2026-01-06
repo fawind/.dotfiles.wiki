@@ -9,3 +9,16 @@ Collection of useful stuff.
 [Check Point SSL Network Extender](https://aur.archlinux.org/packages/snx/)
 * Connect: `snx -s 141.89.226.132 -u firstname.lastname`
 * Disconnect: `snx -d`
+
+## Ghostty Config
+
+```
+theme = github
+title = tty
+macos-icon = retro
+window-decoration = false
+cursor-color = #ff0000
+cursor-style = block
+shell-integration-features = no-cursor
+bell-features = system
+```
