@@ -22,3 +22,10 @@ cursor-style = block
 shell-integration-features = no-cursor
 bell-features = system
 ```
+
+## Fzf Ctrl+r
+
+```bash
+export FZF_CTRL_R_OPTS='--height 8'
+[ -f ~/.fzf.zsh ] && source ~/.fzf.zsh
+```
